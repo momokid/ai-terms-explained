@@ -1,0 +1,2 @@
+# Only chapter 9 needs a package. Every other chapter uses the standard library.
+mcp>=2.3
