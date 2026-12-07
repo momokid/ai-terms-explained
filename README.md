@@ -34,8 +34,8 @@ Run every script from this folder.
 | 3 | Self-supervised learning, auto-regressive and masked models, temperature | `python ch03_self_supervised.py`, `python ch03_next_token.py` and `python ch03_temperature.py` |
 | 4 | Embeddings and search by meaning | `python ch04_embeddings.py "your search"` and `python ch04_limits.py` |
 | 5 | Supervised and unsupervised learning, with a MoMo scam detector | `python ch05_scam_detector.py`, `python ch05_compare.py` and `python ch05_group_messages.py` |
-| 6 | Multimodal models reading a payment screenshot | `python ch06_read_screenshot.py` |
-| 7 | Retrieval-augmented generation (RAG) | `python ch07_rag.py "your question"` |
+| 6 | Multimodal models reading a payment screenshot | `python ch06_read_screenshot.py` and `python ch06_tricks.py` |
+| 7 | Retrieval-augmented generation (RAG) | `python ch07_rag.py "your question"` and `python ch07_tests.py` |
 | 8 | Bots compared with agents | `python ch08_bot.py` and `python ch08_agent.py` |
 | 9 | MCP, the Model Context Protocol | `pip install -r requirements.txt`, then `python ch09_mcp_client.py` |
 | 10 | Fine-tuning, and trying few-shot prompts first | `python ch10_prepare_data.py` and `python ch10_few_shot.py` |
