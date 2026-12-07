@@ -54,11 +54,12 @@ def run_agent(message):
     return "(The agent gave up after too many steps. A human should answer this one.)"
 
 
-MESSAGES = [" ".join(sys.argv[1:])] if len(sys.argv) > 1 else [
-    "I paid GHS 300 for order 1043. Transaction ID 7781234567. When will it arrive?",
-    "Has order 1051 been paid, and when will it come?",
-]
-print(f"Model: {CHAT_MODEL}\n")
-for message in MESSAGES:
-    print(f"Customer: {message}")
-    print(f"Agent:    {run_agent(message)}\n")
+if __name__ == "__main__":
+    MESSAGES = [" ".join(sys.argv[1:])] if len(sys.argv) > 1 else [
+        "I paid GHS 300 for order 1043. Transaction ID 7781234567. When will it arrive?",
+        "Has order 1051 been paid, and when will it come?",
+    ]
+    print(f"Model: {CHAT_MODEL}\n")
+    for message in MESSAGES:
+        print(f"Customer: {message}")
+        print(f"Agent:    {run_agent(message)}\n")

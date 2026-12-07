@@ -36,9 +36,9 @@ Run every script from this folder.
 | 5 | Supervised and unsupervised learning, with a MoMo scam detector | `python ch05_scam_detector.py`, `python ch05_compare.py` and `python ch05_group_messages.py` |
 | 6 | Multimodal models reading a payment screenshot | `python ch06_read_screenshot.py` and `python ch06_tricks.py` |
 | 7 | Retrieval-augmented generation (RAG) | `python ch07_rag.py "your question"` and `python ch07_tests.py` |
-| 8 | Bots compared with agents | `python ch08_bot.py` and `python ch08_agent.py` |
-| 9 | MCP, the Model Context Protocol | `pip install -r requirements.txt`, then `python ch09_mcp_client.py` |
-| 10 | Fine-tuning, and trying few-shot prompts first | `python ch10_prepare_data.py` and `python ch10_few_shot.py` |
+| 8 | Bots compared with agents | `python ch08_bot.py`, `python ch08_agent.py` and `python ch08_tests.py` |
+| 9 | MCP, the Model Context Protocol | `pip install -r requirements.txt`, then `python ch09_mcp_client.py` and `python ch09_mcp_agent.py` |
+| 10 | Fine-tuning, and trying few-shot prompts first | `python ch10_prepare_data.py`, `python ch10_few_shot.py` and `python ch10_evaluate.py` |
 
 ## Use Ama's tools from Claude
 
