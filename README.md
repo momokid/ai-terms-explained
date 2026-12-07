@@ -30,8 +30,8 @@ Run every script from this folder.
 | Chapter | What you learn | Run |
 | --- | --- | --- |
 | 1 | Language models, LLMs and foundation models | `python ch01_chat.py`, `python ch01_inside.py`, `python ch01_many_jobs.py` and `python ch01_chain.py` |
-| 2 | Tokens and the context window | `python ch02_tokens.py` |
-| 3 | Self-supervised learning, auto-regressive and masked models | `python ch03_self_supervised.py` and `python ch03_next_token.py` |
+| 2 | Tokens and the context window | `python ch02_tokens.py`, `python ch02_pieces.py` and `python ch02_context.py` |
+| 3 | Self-supervised learning, auto-regressive and masked models, temperature | `python ch03_self_supervised.py`, `python ch03_next_token.py` and `python ch03_temperature.py` |
 | 4 | Embeddings and search by meaning | `python ch04_embeddings.py "your search"` |
 | 5 | Supervised and unsupervised learning, with a MoMo scam detector | `python ch05_scam_detector.py` and `python ch05_group_messages.py` |
 | 6 | Multimodal models reading a payment screenshot | `python ch06_read_screenshot.py` |

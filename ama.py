@@ -2,6 +2,7 @@
 import json
 import math
 import os
+import sys
 import urllib.error
 import urllib.request
 
@@ -10,6 +11,9 @@ OLLAMA_URL = os.environ.get("AMA_OLLAMA_URL", "http://localhost:11434")
 CHAT_MODEL = os.environ.get("AMA_CHAT_MODEL", "gemma3:1b")
 VISION_MODEL = os.environ.get("AMA_VISION_MODEL", "moondream")
 EMBED_MODEL = os.environ.get("AMA_EMBED_MODEL", "all-minilm")
+
+# Windows consoles default to an old code page that can't print ▁, emoji or other languages.
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
 
