@@ -1,6 +1,6 @@
-# Ama's Shop AI
+# AI Terms, Explained
 
-The companion code for the anwarverse.com article that teaches AI engineering through one story. Ama runs a small phone accessories shop in Accra, and her inbox is full of questions, complaints and MoMo scams. Chapter by chapter, you build her an AI assistant on your own laptop.
+The companion code for [AI Terms, Explained](https://anwarverse.com/articles/ai-terms-explained), a series on anwarverse.com that teaches AI engineering through one story. Ama runs a small phone accessories shop in Accra, and her inbox is full of questions, complaints and MoMo scams. Chapter by chapter, you build her an AI assistant on your own laptop.
 
 Everything runs locally and for free with [Ollama](https://ollama.com). Chapters 1 to 8 and 10 use only the Python standard library, so there is nothing to install with pip until chapter 9.
 
@@ -47,7 +47,7 @@ The chapter 9 server works with any MCP app. Use the Python that has `mcp` insta
 Claude Code:
 
 ```bash
-claude mcp add ama-shop -- python /full/path/to/ama-shop-ai/ch09_mcp_server.py
+claude mcp add ama-shop -- python /full/path/to/ai-terms-explained/ch09_mcp_server.py
 ```
 
 Claude Desktop: open Settings, then Developer, then Edit Config, add this to `claude_desktop_config.json`, and restart the app.
@@ -57,7 +57,7 @@ Claude Desktop: open Settings, then Developer, then Edit Config, add this to `cl
   "mcpServers": {
     "ama-shop": {
       "command": "python",
-      "args": ["/full/path/to/ama-shop-ai/ch09_mcp_server.py"]
+      "args": ["/full/path/to/ai-terms-explained/ch09_mcp_server.py"]
     }
   }
 }
